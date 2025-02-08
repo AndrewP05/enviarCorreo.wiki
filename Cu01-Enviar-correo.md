@@ -7,7 +7,7 @@
 | Datos de entrada | N/A |
 | Datos de salida | N/A |
 | Actor | Cliente |
-| Requerimientos base |  |
+| Requerimientos base | [Rq01](https://github.com/AndrewP05/enviarCorreo/wiki/Requerimientos) |
 | Precondiciones | el correo electrónico del destinatario debe pertenecer al dominio @ucentral.edu.co |
 | Postcondiciones | el correo llegara al destinatario si es una cuenta valida y esta creada |
 | Autor | AndrewP05, Bri0714 – 08/02/2025 |
