@@ -2,4 +2,4 @@
 
 | Código | Nombre clave | Prioridad |
 | ------------- | ------------- | ------------- |
-| | Enviar correo | alta |
+|[Cu01](https://github.com/AndrewP05/enviarCorreo/wiki/Cu01-Enviar-correo) | Enviar correo | alta |
