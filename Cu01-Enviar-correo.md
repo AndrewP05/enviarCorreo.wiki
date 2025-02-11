@@ -30,5 +30,7 @@
 | 2. Los archivos adjuntos no son PNG, JPG, PDF | 2.1. Genera mensaje de error: Solo se permiten archivos con extensiones PNG, JPG y PDF |
 | 3. Los archivos adjuntos pesan mas de 5MB | 3.1. Genera mensaje de error: Los archivos no pueden ser mayores a 5MB |
 
+<center>
+    <img src="https://github.com/user-attachments/assets/d393afcf-84cb-4863-b159-38421f5f8f68" alt="image">
+</center>
 
-![image](https://github.com/user-attachments/assets/d393afcf-84cb-4863-b159-38421f5f8f68)
