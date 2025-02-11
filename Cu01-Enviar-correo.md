@@ -32,5 +32,6 @@
 
 ## Diagrama de Casos de Uso
 
-<img src="https://github.com/user-attachments/assets/d393afcf-84cb-4863-b159-38421f5f8f68" alt="image" style="display: block; margin: auto;">
+![Diagrama de caso de uso](https://github.com/user-attachments/assets/a938ab93-4302-4cb8-8795-d4ddf1115920)
+
 
