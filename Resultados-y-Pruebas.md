@@ -17,7 +17,11 @@ Este documento detalla las pruebas realizadas al sistema de envío de correos el
 4. Enviar el correo.
 
 **Resultado esperado:** El sistema muestra el mensaje `Correo enviado con éxito a destinatario@ucentral.edu.co`.
+
 ![image](https://github.com/user-attachments/assets/d3f29a3e-10f0-4ddd-aa26-6997863d8ae4)
+
+![image](https://github.com/user-attachments/assets/3aa54781-26a4-48b0-955f-5eaa5fba5d56)
+
 
 ---
 
@@ -30,6 +34,8 @@ Este documento detalla las pruebas realizadas al sistema de envío de correos el
 3. Intentar enviar el correo.
 
 **Resultado esperado:** El sistema muestra el mensaje de error `Error: Solo se pueden enviar correos al dominio ucentral.edu.co.` y no permite el envío.
+
+![image](https://github.com/user-attachments/assets/d8ce985b-6eba-4aa2-83f9-df64120c2ae8)
 
 ---
 
@@ -44,6 +50,10 @@ Este documento detalla las pruebas realizadas al sistema de envío de correos el
 
 **Resultado esperado:** El sistema muestra el mensaje `Correo enviado con éxito a destinatario@ucentral.edu.co` y el destinatario recibe el correo con el archivo adjunto.
 
+![image](https://github.com/user-attachments/assets/665e296b-0925-4915-8d98-ebe142b4e2bc)
+
+![image](https://github.com/user-attachments/assets/bad14bce-c28c-4b04-abfe-b7558b62f359)
+
 ---
 
 ### 4. Restricción de Tamaño del Archivo Adjunto
@@ -57,6 +67,8 @@ Este documento detalla las pruebas realizadas al sistema de envío de correos el
 
 **Resultado esperado:** El sistema muestra el mensaje `Error: El archivo no puede ser mayor a 5 MB.` y no permite el envío.
 
+![image](https://github.com/user-attachments/assets/c23ae107-e4f0-4546-be36-9e97e25fbe9d)
+
 ---
 
 ### 5. Restricción de Formato de Archivo Adjunto
@@ -69,6 +81,8 @@ Este documento detalla las pruebas realizadas al sistema de envío de correos el
 4. Intentar enviar el correo.
 
 **Resultado esperado:** El sistema muestra el mensaje `Error: Solo se permiten archivos con extensiones PNG, JPG y PDF.` y no permite el envío.
+
+![image](https://github.com/user-attachments/assets/71ae6d56-179e-4dbf-a480-120b9dee92cf)
 
 ---
 
