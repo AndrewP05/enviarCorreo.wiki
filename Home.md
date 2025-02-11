@@ -4,7 +4,7 @@ Aplicativo que envía correos exclusivamente al dominio **@ucentral.edu.co**, co
 | Requerimientos | Versión |
 | ------------- | ------------- |
 | JDK | 13 o superior |
-| JavaMail | 1.6.2 o superior |
+| [JavaMail](https://github.com/AndrewP05/enviarCorreo/tree/main/dist/lib) | 1.6.2 o superior |
 
 # **Sistemas Distribuidos**  
 
